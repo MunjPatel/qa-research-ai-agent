@@ -11,4 +11,7 @@ streamlit run app/dashboard.py
 pytest tests -q
 ```
 
+## Live demo
+
+[https://munj-research-ai-agent.streamlit.app/](https://munj-research-ai-agent.streamlit.app/)
 Committed artifacts under `outputs/` power the demo dashboard.
