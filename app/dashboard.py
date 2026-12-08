@@ -12,10 +12,9 @@ from pathlib import Path
 # ── Path setup ────────────────────────────────────────────────────────────────
 APP_DIR  = Path(__file__).resolve().parent
 ROOT     = APP_DIR.parent
-PROJECTS = ROOT.parents[1]            # …/portfolio/projects
 
 sys.path.insert(0, str(ROOT / "src"))
-sys.path.insert(0, str(PROJECTS))     # so `import shared` works
+sys.path.insert(0, str(ROOT))  # local shared/
 
 import pandas as pd
 import plotly.graph_objects as go
